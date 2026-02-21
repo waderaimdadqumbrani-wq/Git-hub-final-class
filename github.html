@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub</title>
+</head>
+<body>
+    <H1>GitHub</H1>
+    <!-- ===================== BASIC SETUP COMMANDS ===================== -->
+
+<!-- # git config --global user.name "Your Name" -->
+<p>Ye command Git me aapka naam set karti hai jo har commit ke sath show hoga. Isko sirf ek baar set karna hota hai.</p>
+
+<!-- # git config --global user.email "your@email.com" -->
+<p>Ye command Git me aapka email set karti hai jo commits ke sath linked hota hai. Ye email GitHub account ke email se match hona chahiye.</p>
+
+<!-- # git config --list -->
+<p>Is command se aap apni Git configuration settings dekh sakte hain.</p>
+
+<!-- ===================== REPOSITORY COMMANDS ===================== -->
+
+<!-- # git init -->
+<p>Naye project folder ko Git repository banane ke liye use hota hai. Ye .git folder create karta hai jo version control manage karta hai.</p>
+
+<!-- # git clone https://github.com/username/repository.git -->
+<p>GitHub se kisi existing repository ko apne computer me download karne ke liye use hota hai.</p>
+
+<!-- ===================== STATUS & TRACKING ===================== -->
+
+<!-- # git status -->
+<p>Project ki current condition dikhata hai, jaise kaun si files modified ya untracked hain.</p>
+
+<!-- # git add filename -->
+<p>Specific file ko staging area me add karta hai taake wo next commit me include ho.</p>
+
+<!-- # git add . -->
+<p>Saari modified aur new files ko ek sath staging area me add karta hai.</p>
+
+<!-- # git restore filename -->
+<p>Kisi file ke changes ko undo karne ke liye use hota hai (working directory me).</p>
+
+<!-- ===================== COMMIT COMMANDS ===================== -->
+
+<!-- # git commit -m "Your commit message" -->
+<p>Staged files ko permanently save karta hai repository history me. -m ke sath message likhna zaroori hota hai.</p>
+
+<!-- # git commit -am "Message" -->
+<p>Modified tracked files ko directly stage aur commit karta hai (new files ke liye git add zaroori hai).</p>
+
+<!-- ===================== BRANCHING COMMANDS ===================== -->
+
+<!-- # git branch -->
+<p>Saari existing branches ki list dikhata hai.</p>
+
+<!-- # git branch branch-name -->
+<p>Nayi branch create karta hai.</p>
+
+<!-- # git checkout branch-name -->
+<p>Kisi existing branch me switch karta hai.</p>
+
+<!-- # git checkout -b branch-name -->
+<p>Nayi branch create karta hai aur turant usme switch bhi karta hai.</p>
+
+<!-- # git switch branch-name -->
+<p>Modern tarika branch change karne ka (checkout ki jagah use hota hai).</p>
+
+<!-- # git merge branch-name -->
+<p>Specified branch ke changes current branch me merge karta hai.</p>
+
+<!-- # git branch -d branch-name -->
+<p>Branch ko delete karta hai (agar merge ho chuki ho).</p>
+
+<!-- ===================== REMOTE (GITHUB) COMMANDS ===================== -->
+
+<!-- # git remote add origin https://github.com/username/repository.git -->
+<p>Local repository ko GitHub repository se connect karta hai.</p>
+
+<!-- # git remote -v -->
+<p>Connected remote repositories ki list dikhata hai.</p>
+
+<!-- # git push origin main -->
+<p>Local commits ko GitHub ke main branch par upload karta hai.</p>
+
+<!-- # git push -u origin main -->
+<p>Pehli baar push karte waqt upstream set karta hai taake future me sirf git push likhna pade.</p>
+
+<!-- # git pull origin main -->
+<p>GitHub se latest changes download karke merge karta hai.</p>
+
+<!-- # git fetch -->
+<p>Remote changes download karta hai bina merge kiye.</p>
+
+<!-- ===================== HISTORY COMMANDS ===================== -->
+
+<!-- # git log -->
+<p>Commit history detail me dikhata hai.</p>
+
+<!-- # git log --oneline -->
+<p>Short form me commit history dikhata hai.</p>
+
+<!-- # git diff -->
+<p>Working directory aur staged files ke changes ka difference dikhata hai.</p>
+
+<!-- # git show commit-id -->
+<p>Kisi specific commit ka detail show karta hai.</p>
+
+<!-- ===================== STASH COMMANDS ===================== -->
+
+<!-- # git stash -->
+<p>Temporary changes ko save karta hai bina commit kiye.</p>
+
+<!-- # git stash list -->
+<p>Saved stash ki list dikhata hai.</p>
+
+<!-- # git stash apply -->
+<p>Last stash ko wapas apply karta hai.</p>
+
+<!-- # git stash pop -->
+<p>Stash ko apply karke remove bhi kar deta hai.</p>
+
+<!-- ===================== RESET & CLEAN COMMANDS ===================== -->
+
+<!-- # git reset filename -->
+<p>File ko staging area se remove karta hai.</p>
+
+<!-- # git reset --hard -->
+<p>Saare changes ko completely undo karta hai (dangerous command).</p>
+
+<!-- # git clean -f -->
+<p>Untracked files ko delete karta hai.</p>
+</body>
+</html>
